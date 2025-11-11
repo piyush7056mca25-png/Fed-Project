@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Interiors</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <!-- Header and Navbar -->
+  <header>
+    <div class="logo">Dream Interiors</div>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#consultation">Consultation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <style></style>
+    <h2>Design That Inspires</h2>
+    <p>We create beautiful interiors tailored to your lifestyle and comfort.</p>
+    <a href ="#consultation"><button>Book Consultation</button></a>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+  <h3>Project Portfolio</h3>
+  <div class="portfolio-gallery">
+    <div class="portfolio-item">
+      <img src="https://static.asianpaints.com/content/dam/asianpaintsbeautifulhomes/gallery/living-room/classic-contemporary-u-shaped-living-room-with-cream-sofa-set-and-wooden-wall-paneling/sophisticated-neutral-living-room-design.jpg.transform/bh-gallery-listing/image.webp" alt="Modern living room with beige sofa set">
+      <p>Modern Living Room</p>
+    </div>
+
+    <div class="portfolio-item">
+      <img src="https://images.livspace-cdn.com/w:640/plain/https://d3gq2merok8n5r.cloudfront.net/abhinav/design-ideas-thumbnails-1628773921-7vSz1/jas-2025-1752131881-hKij1/mbr-1752137361-0Fu1s/04-1757316729-GSUTn.jpg" alt="Elegant luxury bedroom design">
+      <p>Luxury Bedroom</p>
+    </div>
+
+    <div class="portfolio-item">
+      <img src="https://images.livspace-cdn.com/w:640/plain/https://d3gq2merok8n5r.cloudfront.net/abhinav/design-ideas-thumbnails-1628773921-7vSz1/jas-2025-1752131881-hKij1/kitchen-1752131894-etFQT/16-1757321248-sSRo4.jpg" alt="Contemporary kitchen with wooden cabinets">
+      <p>Contemporary Kitchen</p>
+    </div>
+  </div>
+</section>
+
+  <!-- Before/After -->
+    <section class="section">
+      <h3>Before & After</h3>
+      <div class="before-after">
+        <div class="ba-card">
+          <img class="ba-img" src="https://images.squarespace-cdn.com/content/v1/5b3fe49df8370a3a890259e8/1638380504725-XPV1S1AS32EE5QBE2P7J/IMG_3880.jpg?format=1500w" alt="">
+          <p class="ba-caption">Before Renovation</p>
+        </div>
+        <div class="ba-card">
+          <img class="ba-img" src="https://images.squarespace-cdn.com/content/v1/5b3fe49df8370a3a890259e8/1638380477643-4FF6Z9UVXT5VJ3NBYUHF/IMG_5312+%281%29.jpg?format=1500w" alt="">
+          <p class="ba-caption">After Renovation</p>
+        </div>
+      </div>
+    </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h3>Our Services</h3>
+    <ul>
+      <li>Residential Design – Personalized interiors for homes and apartments</li>
+      <li>Commercial Design – Elegant and functional offices, cafes, and retail stores</li>
+    </ul>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing">
+    <h3>Pricing</h3>
+    <table>
+      <tr><th>Package</th><th>Room Type</th><th>Fee</th></tr>
+      <tr><td>Basic</td><td>Single Room</td><td>₹3,000</td></tr>
+      <tr><td>Standard</td><td>2–3 Rooms</td><td>₹7,500</td></tr>
+      <tr><td>Premium</td><td>Full House</td><td>₹15,000</td></tr>
+    </table>
+  </section>
+  
+  <!-- Consultation Form -->
+  <section id="consultation">
+    <h3>Book a Consultation</h3>
+    <form>
+      <label for="name">Full Name</label>
+      <input id="name" type="text" name="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email Address</label>
+      <input id="email" type="email" name="email" placeholder="Enter your email address" required>
+
+      <label for="phone">Phone Number</label>
+      <input id="phone" type="tel" name="phone" placeholder="Enter your phone number" pattern="{10}" title="Enter a valid 10-digit number" required>
+
+      <label for="details">Project Details</label>
+      <textarea id="details" name="details" placeholder="Briefly describe your project" required></textarea>
+
+      <label for="budget">Budget Range</label>
+      <select id="budget" name="budget" required>
+        <option value="">Select your budget</option>
+        <option>₹50k - ₹1L</option>
+        <option>₹1L - ₹3L</option>
+        <option>₹3L - ₹5L</option>
+        <option>Above ₹5L</option>
+      </select>
+
+      <label for="style">Style Preference</label>
+      <select id="style" name="style" required>
+        <option value="">Choose a style</option>
+        <option>Modern</option>
+        <option>Minimalist</option>
+        <option>Classic</option>
+        <option>Industrial</option>
+      </select>
+
+      <label for="date">Preferred Consultation Date</label>
+      <input id="date" type="date" name="date" required>
+
+      <label for="budget-number">Approximate Area (sq ft)</label>
+      <input id="budget-number" type="number" name="area" placeholder="Enter approximate area" required>
+
+      <button type="submit">Submit Request</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy;<!--entity--> 2025 Dream Interiors · All Rights Reserved
+  </footer>
+</body>
+</html>
